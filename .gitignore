@@ -1,0 +1,14 @@
+# Nix build links and disk images
+/result
+/result-*
+*.img
+*.img.zst
+
+# Exported NVMe configuration
+/orangepi-rv2-nvme-config.tar.gz
+/cfg/
+
+# Local credentials and proxy configuration
+/.aws/
+/xray.json
+/xray-xhttp-tls.json
